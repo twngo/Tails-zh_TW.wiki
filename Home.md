@@ -2,6 +2,6 @@ Welcome to the tails wiki!
 
 工作流程圖
 
-核心文件翻譯認領分工
+[核心文件翻譯認領分工](https://github.com/twngo/tails/wiki/core_to_translate)
 
-重要辭彙表參考
+[重要辭彙表參考](https://github.com/twngo/tails/wiki/glossary)
