@@ -1,3 +1,5 @@
+[重要辭彙表](https://github.com/twngo/tails/wiki/glossary)
+
 referring from [tails official website](https://tails.boum.org/contribute/l10n_tricks/core_po_files.txt)
 
 tails/wiki/src/
