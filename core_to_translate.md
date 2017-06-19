@@ -6,8 +6,8 @@ tails/wiki/src/
 
 1. ~~about~~
 1. ~~doc~~
-1. 1. doc/about
-1. 1. doc/about.index
+1. ~~doc/about~~
+1. ~~doc/about.index~~
 1. 1. doc/about/features
 1. 1. doc/about/fingerprint
 1. 1. doc/about/license
