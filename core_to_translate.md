@@ -43,7 +43,7 @@ tails/wiki/src/
 1. 1. doc/upgrade/error/download
 1. 1. doc/upgrade/error/install
 1. 1. doc/upgrade/error
-1. 1. getting_started
+1. ~~getting_started~~
 1. ~~home~~
 1. ~~index~~
 1. ~~install~~
