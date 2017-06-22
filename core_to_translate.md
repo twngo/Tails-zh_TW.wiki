@@ -3,6 +3,11 @@
 referring from [tails official website](https://tails.boum.org/contribute/l10n_tricks/core_po_files.txt)
 
 tails/wiki/src/
+第一階段分工
+
+5～ 22 Mdrights
+
+23～39 jx
 
 1. ~~about~~
 1. ~~doc~~
