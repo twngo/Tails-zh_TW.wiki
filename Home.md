@@ -4,4 +4,4 @@ Welcome to the tails wiki!
 
 [核心文件翻譯認領分工](https://github.com/twngo/tails/wiki/core_to_translate)
 
-[重要辭彙表參考](https://github.com/twngo/tails/wiki/glossary)
+[重要辭彙表參考](https://oasis.sandstorm.io/grain/2R79mTNjLjwjeRSsenECwB) 增補中
