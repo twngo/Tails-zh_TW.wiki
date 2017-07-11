@@ -31,7 +31,7 @@ tails/wiki/src/
 1. 1. doc/first_steps/persistence/configure
 1. 1. doc/first_steps/persistence/delete
 1. 1. doc/first_steps/persistence/use
-1. 1. doc/first_steps/persistence/warnings
+1. ~~doc/first_steps/persistence/warnings~~
 1. ~~doc/first_steps/shutdown~~
 1. ~~doc/first_steps/startup_options~~
 1. ~~doc/first_steps/startup_options/administration_password~~
