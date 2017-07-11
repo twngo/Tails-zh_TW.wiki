@@ -32,22 +32,22 @@ tails/wiki/src/
 1. 1. doc/first_steps/persistence/delete
 1. 1. doc/first_steps/persistence/use
 1. 1. doc/first_steps/persistence/warnings
-1. 1. doc/first_steps/shutdown
-1. 1. doc/first_steps/startup_options
-1. 1. doc/first_steps/startup_options/administration_password
-1. 1. doc/first_steps/startup_options/bridge_mode
-1. 1. doc/first_steps/startup_options/mac_spoofing
-1. 1. doc/first_steps/reset
-1. 1. doc/first_steps/reset.intro
-1. 1. doc/first_steps/reset/linux
-1. 1. doc/first_steps/reset/windows
-1. 1. doc/first_steps/reset/mac
-1. 1. doc/first_steps/upgrade
-1. 1. doc/first_steps/upgrade/release_notes.inline
-1. 1. doc/upgrade/error/check
-1. 1. doc/upgrade/error/download
-1. 1. doc/upgrade/error/install
-1. 1. doc/upgrade/error
+1. ~~doc/first_steps/shutdown~~
+1. ~~doc/first_steps/startup_options~~
+1. ~~doc/first_steps/startup_options/administration_password~~
+1. ~~doc/first_steps/startup_options/bridge_mode~~
+1. ~~doc/first_steps/startup_options/mac_spoofing~~
+1. ~~doc/first_steps/reset~~
+1. ~~doc/first_steps/reset.intro~~
+1. ~~doc/first_steps/reset/linux~~
+1. ~~doc/first_steps/reset/windows~~
+1. ~~doc/first_steps/reset/mac~~
+1. ~~doc/first_steps/upgrade~~
+1. ~~doc/first_steps/upgrade/release_notes.inline~~
+1. ~~doc/upgrade/error/check~~
+1. ~~doc/upgrade/error/download~~
+1. ~~doc/upgrade/error/install~~
+1. ~~doc/upgrade/error~~
 1. ~~getting_started~~
 1. ~~home~~
 1. ~~index~~
@@ -101,8 +101,8 @@ tails/wiki/src/
 1. ~~sidebar~~
 1. ~~support~~
 1. ~~upgrade~~
-1. 1. upgrade/clone
-1. 1. upgrade/clone/overview
-1. 1. upgrade/tails
-1. 1. upgrade/tails/overview
+1. ~~upgrade/clone~~
+1. ~~upgrade/clone/overview~~
+1. ~~upgrade/tails~~
+1. ~~upgrade/tails/overview~~
 
