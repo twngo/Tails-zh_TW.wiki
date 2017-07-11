@@ -97,7 +97,7 @@ tails/wiki/src/
 1. 1. install/win
 1. 1. install/win/usb
 1. 1. install/win/usb/overview
-1. 1. misc/unsafe_browser_warning
+1. ~~misc/unsafe_browser_warning~~
 1. ~~sidebar~~
 1. ~~support~~
 1. ~~upgrade~~
