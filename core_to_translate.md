@@ -1,4 +1,4 @@
-[重要辭彙表](https://github.com/twngo/tails/wiki/glossary)
+[重要辭彙表](https://oasis.sandstorm.io/grain/2R79mTNjLjwjeRSsenECwB/)
 
 referring from [tails official website](https://tails.boum.org/contribute/l10n_tricks/core_po_files.txt)
 
