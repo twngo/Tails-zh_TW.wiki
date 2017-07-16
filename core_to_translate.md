@@ -52,14 +52,14 @@ tails/wiki/src/
 1. ~~home~~
 1. ~~index~~
 1. ~~install~~
-1. 1. install/clone
-1. 1. install/debian/clone/overview
-1. 1. install/debian
-1. 1. install/debian/usb
-1. 1. install/debian/usb/overview
-1. 1. install/download
+1. ~~install/clone~~
+1. ~~install/debian/clone/overview~~
+1. ~~install/debian~~
+1. ~~install/debian/usb~~
+1. ~~install/debian/usb/overview~~
+1. ~~install/download~~
 1. 1. install/download/openpgp
-1. 1. install/dvd
+1. ~~install/dvd~~
 1. 1. install/expert/usb
 1. 1. install/expert/usb/overview
 1. 1. install/inc/overview
