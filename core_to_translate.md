@@ -84,19 +84,19 @@ tails/wiki/src/
 1. ~~install/linux~~
 1. ~~install/linux/usb~~
 1. ~~install/linux/usb/overview~~
-1. 1. install/mac/clone
-1. 1. install/mac/clone/overview
-1. 1. install/mac/dvd
-1. 1. install/mac/dvd/overview
+1. ~~install/mac/clone~~
+1. ~~install/mac/clone/overview~~
+1. ~~install/mac/dvd~~
+1. ~~install/mac/dvd/overview~~
 1. ~~install/mac~~
-1. 1. install/mac/usb
-1. 1. install/mac/usb/overview
+1. ~~install/mac/usb~~
+1. ~~install/mac/usb/overview~~
 1. ~~install/os~~
 1. ~~install/vm~~
-1. 1. install/win/clone/overview
+1. ~~install/win/clone/overview~~
 1. ~~install/win~~
-1. 1. install/win/usb
-1. 1. install/win/usb/overview
+1. ~~install/win/usb~~
+1. ~~install/win/usb/overview~~
 1. ~~misc/unsafe_browser_warning~~
 1. ~~sidebar~~
 1. ~~support~~
