@@ -64,9 +64,9 @@ tails/wiki/src/
 1. ~~install/expert/usb/overview~~
 1. ~~install/inc/overview~~
 1. ~~install/inc/overview/vm~~
-1. 1. install/inc/router/clone
-1. 1. install/inc/router/why_extra.inline
-1. 1. install/inc/router/why_two.inline
+1. ~~install/inc/router/clone~~
+1. ~~install/inc/router/why_extra.inline~~
+1. ~~install/inc/router/why_two.inline~~
 1. 1. install/inc/steps/bittorrent_verification.inline
 1. 1. install/inc/steps/create_persistence.inline
 1. 1. install/inc/steps/debian_requirements.inline
