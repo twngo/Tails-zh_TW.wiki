@@ -60,10 +60,10 @@ tails/wiki/src/
 1. ~~install/download~~
 1. 1. install/download/openpgp
 1. ~~install/dvd~~
-1. 1. install/expert/usb
-1. 1. install/expert/usb/overview
-1. 1. install/inc/overview
-1. 1. install/inc/overview/vm
+1. ~~install/expert/usb~~
+1. ~~install/expert/usb/overview~~
+1. ~~install/inc/overview~~
+1. ~~install/inc/overview/vm~~
 1. 1. install/inc/router/clone
 1. 1. install/inc/router/why_extra.inline
 1. 1. install/inc/router/why_two.inline
@@ -79,7 +79,7 @@ tails/wiki/src/
 1. 1. install/inc/steps/restart_first_time.inline
 1. 1. install/inc/steps/restart_second_time.inline
 1. 1. install/inc/steps/verify_up-to-date.inline
-1. 1. install/inc/tails-installation-assistant.inline
+1. ~~install/inc/tails-installation-assistant.inline~~
 1. ~~install/linux/clone/overview~~
 1. ~~install/linux~~
 1. ~~install/linux/usb~~
