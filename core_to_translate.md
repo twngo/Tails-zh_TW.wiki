@@ -69,16 +69,16 @@ tails/wiki/src/
 1. ~~install/inc/router/why_two.inline~~
 1. ~~install/inc/steps/bittorrent_verification.inline~~
 1. 1. install/inc/steps/create_persistence.inline
-1. 1. install/inc/steps/debian_requirements.inline
+1. ~~install/inc/steps/debian_requirements.inline~~
 1. 1. install/inc/steps/download.inline
-1. 1. install/inc/steps/install_final.inline
+1. ~~install/inc/steps/install_final.inline~~
 1. ~~install/inc/steps/install_intermediary_intro.inline~~
 1. ~~install/inc/steps/install_intermediary_outro.inline~~
 1. ~~install/inc/steps/mac_startup_disks.inline~~
 1. 1. install/inc/steps/not_at_all.inline
 1. 1. install/inc/steps/restart_first_time.inline
-1. 1. install/inc/steps/restart_second_time.inline
-1. 1. install/inc/steps/verify_up-to-date.inline
+1. ~~install/inc/steps/restart_second_time.inline~~
+1. ~~install/inc/steps/verify_up-to-date.inline~~
 1. ~~install/inc/tails-installation-assistant.inline~~
 1. ~~install/linux/clone/overview~~
 1. ~~install/linux~~
