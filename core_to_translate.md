@@ -68,7 +68,7 @@ tails/wiki/src/
 1. ~~install/inc/router/why_extra.inline~~
 1. ~~install/inc/router/why_two.inline~~
 1. ~~install/inc/steps/bittorrent_verification.inline~~
-1. 1. install/inc/steps/create_persistence.inline
+1. ~~install/inc/steps/create_persistence.inline~~
 1. ~~install/inc/steps/debian_requirements.inline~~
 1. 1. install/inc/steps/download.inline
 1. ~~install/inc/steps/install_final.inline~~
