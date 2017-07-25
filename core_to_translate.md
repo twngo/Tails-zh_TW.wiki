@@ -106,3 +106,14 @@ tails/wiki/src/
 1. ~~upgrade/tails~~
 1. ~~upgrade/tails/overview~~
 
+
+
+其它已翻文件
+1. about/contact
+1. donate/conceled
+1. donate/thanks
+1. inc/stable_amd64_release_notes
+1. support/chat
+1. support/learn
+1. support/talk
+1. support/talk/languages.inline
