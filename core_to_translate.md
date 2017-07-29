@@ -70,13 +70,13 @@ tails/wiki/src/
 1. ~~install/inc/steps/bittorrent_verification.inline~~
 1. ~~install/inc/steps/create_persistence.inline~~
 1. ~~install/inc/steps/debian_requirements.inline~~
-1. 1. install/inc/steps/download.inline
+1. ~~install/inc/steps/download.inline~~
 1. ~~install/inc/steps/install_final.inline~~
 1. ~~install/inc/steps/install_intermediary_intro.inline~~
 1. ~~install/inc/steps/install_intermediary_outro.inline~~
 1. ~~install/inc/steps/mac_startup_disks.inline~~
-1. 1. install/inc/steps/not_at_all.inline
-1. 1. install/inc/steps/restart_first_time.inline
+1. ~~install/inc/steps/not_at_all.inline~~
+1. ~~install/inc/steps/restart_first_time.inline~~
 1. ~~install/inc/steps/restart_second_time.inline~~
 1. ~~install/inc/steps/verify_up-to-date.inline~~
 1. ~~install/inc/tails-installation-assistant.inline~~
@@ -117,3 +117,18 @@ tails/wiki/src/
 1. support/learn
 1. support/talk
 1. support/talk/languages.inline
+1. news/closing_tails-support
+1. news/fpf_campaign
+1. news/improve_the_infrastructure_behind_Tails
+1. news/mediapart
+1. news/new_SSL_certificate
+1. news/new_SSL_certificate
+1. news/signing_key_transition
+1. news/social_contract
+1. news/Tails_3.0_will_require_a_64-bit_processor
+1. news/tails-support
+1. news/tails-testers
+1. news/thedaywefightback
+1. news/what_we_do_with_your_money
+1. news/who_are_you_helping
+1. news/why_we_need_donations
