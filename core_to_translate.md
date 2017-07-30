@@ -134,6 +134,10 @@ tails/wiki/src/
 1. news/why_we_need_donations
 
 有空待慢慢處理
+1. doc/advanced_topics/*.*
+1. doc/anonymous_internet/*.*
+1. doc/encryption_and_privacy/*.*
+1. doc/sensitive_documents/*.*
 1. support/faq
 1. support/known_issues
 1. news/our_plans_for_2017
