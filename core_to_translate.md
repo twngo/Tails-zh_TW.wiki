@@ -132,3 +132,8 @@ tails/wiki/src/
 1. news/what_we_do_with_your_money
 1. news/who_are_you_helping
 1. news/why_we_need_donations
+
+有空待慢慢處理
+1. support/faq
+1. support/known_issues
+1. news/our_plans_for_2017
