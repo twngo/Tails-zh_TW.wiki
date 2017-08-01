@@ -137,7 +137,7 @@ tails/wiki/src/
 1. doc/advanced_topics/*.*
 1. doc/anonymous_internet/*.*
 1. doc/encryption_and_privacy/*.*
-1. doc/sensitive_documents/*.*
+1. ~~doc/sensitive_documents/*.*~~
 1. support/faq
 1. support/known_issues
-1. news/our_plans_for_2017
+1. ~~news/our_plans_for_2017~~
