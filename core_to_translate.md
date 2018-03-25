@@ -108,33 +108,33 @@ tails/wiki/src/
 
 
 
-其它已翻文件
-1. about/contact
-1. donate/conceled
-1. donate/thanks
-1. inc/stable_amd64_release_notes
-1. support/chat
-1. support/learn
-1. support/talk
-1. support/talk/languages.inline
-1. news/closing_tails-support
-1. news/fpf_campaign
-1. news/improve_the_infrastructure_behind_Tails
-1. news/mediapart
-1. news/new_SSL_certificate
-1. news/new_SSL_certificate
-1. news/signing_key_transition
-1. news/social_contract
-1. news/Tails_3.0_will_require_a_64-bit_processor
-1. news/tails-support
-1. news/tails-testers
-1. news/thedaywefightback
-1. news/what_we_do_with_your_money
-1. news/who_are_you_helping
-1. news/why_we_need_donations
-1. news/our_plans_for_2017
-1. doc/advanced_topics/*.*
-1. doc/sensitive_documents/*.*
+其它已翻文件 other finished docs
+1. ~~about/contact~~
+1. ~~donate/conceled~~
+1. ~~donate/thanks~~
+1. ~~inc/stable_amd64_release_notes~~
+1. ~~support/chat~~
+1. ~~support/learn~~
+1. ~~support/talk~~
+1. ~~support/talk/languages.inline~~
+1. ~~news/closing_tails-support~~
+1. ~~news/fpf_campaign~~
+1. ~~news/improve_the_infrastructure_behind_Tails~~
+1. ~~news/mediapart~~
+1. ~~news/new_SSL_certificate~~
+1. ~~news/new_SSL_certificate~~
+1. ~~news/signing_key_transition~~
+1. ~~news/social_contract~~
+1. ~~news/Tails_3.0_will_require_a_64-bit_processor~~
+1. ~~news/tails-support~~
+1. ~~news/tails-testers~~
+1. ~~news/thedaywefightback~~
+1. ~~news/what_we_do_with_your_money~~
+1. ~~news/who_are_you_helping~~
+1. ~~news/why_we_need_donations~~
+1. ~~news/our_plans_for_2017~~
+1. ~~doc/advanced_topics/*.*~~
+1. ~~doc/sensitive_documents/*.*~~
 
 ### 有空待慢慢處理
 1. doc/anonymous_internet/*.*
