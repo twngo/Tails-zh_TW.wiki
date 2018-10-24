@@ -13,14 +13,15 @@ tails/wiki/src/
 1. ~~doc~~
 1. ~~doc/about~~
 1. ~~doc/about.index~~
-1. 1. doc/about/features
-1. 1. doc/about/fingerprint
-1. 1. doc/about/license
-1. 1. doc/about/openpgp_keys
+1. 1. ~~doc/about/features~~
+1. 1. ~~doc/about/finance~~
+1. 1. ~~doc/about/fingerprint~~
+1. 1. ~~doc/about/license~~
+1. 1. ~~doc/about/openpgp_keys~~
 1. 1. doc/about/requirements
-1. 1. doc/about/tor
+1. 1. ~~doc/about/tor~~
 1. 1. doc/about/trust
-1. 1. doc/about/warning
+1. 1. ~~doc/about/warning~~
 1. 1. doc/first_steps
 1. 1. doc/first_steps.index
 1. 1. doc/first_steps/accessibility
